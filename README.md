@@ -1,7 +1,9 @@
 # FormGuard
 Extensión para comprobar cuestionarios online antes de rellenarlos
 
-7. Instalar en Chrome
+
+
+**Instalar en Chrome**
 
 Abre:
 
@@ -22,7 +24,10 @@ Selecciona la carpeta:
 
 Plain Text
 FormGuard
-8. Instalar en Edge
+
+
+
+**Instalar en Edge**
 
 Abre:
 
@@ -44,7 +49,10 @@ Selecciona:
 
 Plain Text
 FormGuard
-9. Instalar en Firefox
+
+
+
+**Instalar en Firefox**
 
 Abre:
 
